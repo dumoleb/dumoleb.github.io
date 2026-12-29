@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Yuki - Privacy Policy</title>
-<meta name="description" content="Privacy policy for Yuki, a player for Android TV, phones and tablets. Yuki has no accounts and no servers; your playlists, credentials and viewing history stay on your device.">
+<meta name="description" content="Privacy policy for Yuki, a player for Android TV, phones and tablets. Yuki has no user accounts; your playlists, credentials and viewing history stay on your device. A problem report is sent only if you choose to send it.">
 <meta name="google-adsense-account" content="ca-pub-2909392249955267">
 <link rel="icon" href="/assets/yuki-icon.png">
 <link rel="stylesheet" href="/assets/site.css">
@@ -26,7 +26,7 @@
 
 <h1>Yuki - Privacy Policy</h1>
 <p class="lede">
-  Effective 19 December 2026 &middot; Yuki for Android TV, phones and tablets &middot; <code>com.emberkite.yuki</code>
+  Effective 29 December 2026 &middot; Yuki for Android TV, phones and tablets &middot; <code>com.emberkite.yuki</code>
 </p>
 
 <h2>The short version</h2>
@@ -37,15 +37,16 @@
 </div>
 <p>
   Yuki is a media player. You bring your own channel list or media server; Yuki plays it
-  on your television, phone or tablet. <strong>Yuki has no user accounts and runs no servers of its
-  own</strong>, so there is no place for your viewing to be sent to, and there is no
-  profile of you anywhere. Your playlists, credentials, favourites and viewing history
-  stay on your device.
+  on your television, phone or tablet. <strong>Yuki has no user accounts</strong>, and I
+  keep no profile of you. Your playlists, credentials, favourites and viewing history
+  stay on your device. The only service I run receives the reports you choose to send from
+  Report a problem (section 6).
 </p>
 <p>
   What does leave the device is limited and listed in full below: requests to the
   provider <em>you</em> configured, purchase checks with Google Play, Google's
-  analytics and advertising services, and - on a phone or tablet - Google Cast.
+  analytics and advertising services, Google Cast on a phone or tablet, and, only when you
+  choose, a problem report to me.
 </p>
 
 <h2>Who is responsible</h2>
@@ -55,7 +56,7 @@
   <a href="mailto:dumoleb@gmail.com">dumoleb@gmail.com</a>.
 </p>
 
-<h2>What stays on your device and is never sent to me</h2>
+<h2>What stays on your device</h2>
 <p>Stored only in the app's private storage on your device:</p>
 <ul>
   <li>The addresses and <strong>sign-in credentials</strong> of the playlists, Xtream portals and media servers you add</li>
@@ -66,9 +67,13 @@
   <li>All app settings - language, text size, appearance, and the rest</li>
 </ul>
 <p>
-  None of this is transmitted to me, because there is nothing to transmit it to.
+  None of this is sent to me, apart from two facts in a problem report you choose to send:
+  the language Yuki is shown in, and whether the device has more than one profile. A report
+  also says what Yuki was doing; that comes from a separate activity record, not from your
+  watch history (section 6).
   Uninstalling the app, or clearing its data from Android settings, deletes all of it
-  permanently. I cannot recover it, and I cannot see it in the first place.
+  permanently. I cannot recover it, and I cannot see it in the first place. A report you
+  already sent is not on your device; section 6 says how long it is kept.
 </p>
 
 <h2>What leaves the device, and to whom</h2>
@@ -105,7 +110,8 @@
   Firebase automatically collects a standard set of measurements - an app-instance
   identifier, device model, operating-system version, app version, coarse region and
   app-open and session events - and Yuki reads a small remote configuration file that
-  controls how advertising behaves.
+  controls, among other things, how advertising behaves and whether Report a problem is
+  available.
 </p>
 <p>
   Beyond Firebase's automatic collection, <strong>Yuki itself records only these
@@ -121,7 +127,9 @@
   <li>when Premium is bought in this app, which plan was chosen (annual or lifetime) - never
     the price, the order number or any payment detail, which stay with Google Play;</li>
   <li>while you add a source: which kind it is (a playlist, an Xtream account or a Jellyfin
-    server), whether it is your first, second or a later one, whether you submitted it, how
+    server), whether it is your first, second or a later one, whether you submitted it, on a
+    television whether the details were typed with the remote or sent from a phone and how
+    sending from the phone ended, how
     long each step took, how it ended (for example, worked, the server could not be
     reached, the sign-in was refused), how long its channels, films and series and programme
     guide took to load and roughly how many of each it held (as a range such as "up to
@@ -158,8 +166,7 @@
   through me.
 </p>
 <p>
-  The Google Cast library built into the phone and tablet app sends Google anonymised
-  logs about finding Cast devices and casting sessions, with general information about
+  The Google Cast library built into the phone and tablet app sends Google logs about finding Cast devices and casting sessions, with general information about
   the phone and the app, to improve casting. Google states that these logs contain no
   identifier that can be traced back to you, are encrypted in transit, are not shared
   with anyone else and are kept only briefly. They are part of Google Cast itself, so
@@ -168,11 +175,199 @@
   <a href="https://developers.google.com/cast/docs/android_sender/data_disclosure">Google's description</a>.
 </p>
 
-<h3>6. What I do not do</h3>
+<h3>6. Report a problem (only when you choose)</h3>
+<p>
+  From version 1.1, Yuki can have a <strong>Report a problem</strong> screen, in Settings and
+  in the player's menu, on televisions, phones and tablets. You can use it to tell me that
+  something went wrong. It is the only part of Yuki that talks to a service I run. If you do
+  not see it, it is not switched on for your copy of Yuki, and nothing in this section applies
+  to you.
+</p>
+
+<p><strong>When something is sent</strong></p>
 <ul>
-  <li>No crash reporting service is built into the app. The only diagnostics sent are the
-    playback-failure categories and the loading times in section 3, under the same choice.</li>
-  <li>No content, playlist, credential or viewing record is ever uploaded to me or to any third party.</li>
+  <li>Nothing in this section about what you do in Yuki leaves your device until you press
+    <strong>Send</strong>. That covers the report, its details, the activity record and any
+    note you type.</li>
+  <li>When you <strong>open</strong> Report a problem, Yuki sends the device value (described
+    below), your device's time-zone offset and the Yuki version to ask the report service one
+    question: may this device send a report now? The answer decides whether you see the report screen or a
+    message: you have sent enough reports for today, you sent one a moment ago, or reporting is
+    paused. This check keeps nothing.</li>
+  <li>No report is ever sent automatically or in the background. If sending fails, the report
+    is dropped unless you press Retry. It is not kept to send later.</li>
+</ul>
+
+<p><strong>What a report contains</strong></p>
+<ul>
+  <li>the kind of problem you picked (for example <em>Playback</em> or <em>TV guide</em>);</li>
+  <li>where you opened Report a problem (Settings or the player);</li>
+  <li>when you sent it, and your device's time-zone offset from UTC;</li>
+  <li>the Yuki version and build;</li>
+  <li>the device's maker and model, its Android version and its Android API level;</li>
+  <li>the language Yuki is shown in;</li>
+  <li>whether this copy of Yuki is Free or Premium;</li>
+  <li>whether the device is a television, a phone or a tablet;</li>
+  <li>whether several pictures were showing (Multiview and how many channels, or the small
+    window), and how many channels at once Yuki has found this device can show;</li>
+  <li>whether the device has more than one profile (yes or no, never their names or
+    number);</li>
+  <li>the device value (described below);</li>
+  <li>a random number made for this one report, so that pressing Retry never creates a second
+    report;</li>
+  <li>Yuki's activity record (below);</li>
+  <li>on a phone or tablet, the note you typed, if you typed one.</li>
+</ul>
+
+<p>
+  <strong>The activity record.</strong> This is Yuki's own account of what it was doing since
+  it was last started. It has a size limit, and the oldest lines go first: it usually
+  covers the last ten minutes or more, and it can reach back hours or longer if little
+  happened. The line that marks when Yuki was started is always included.
+</p>
+<p>
+  If Yuki was closed and started again within the last day, a report also covers about the last
+  ten minutes before that close, and one line that can be much older (hours or longer). That is
+  the line that marks when Yuki was started that time or, if it has been overwritten, the
+  oldest line still kept, whatever it says.
+</p>
+<p>The activity record lists:</p>
+<ul>
+  <li>which screens were shown;</li>
+  <li>what kind of thing you played (live, catch-up, or a film or episode), when it started and
+    ended, with which player, the kind of stream (its format) and how long it took
+    to start;</li>
+  <li>what failed and how Yuki recovered;</li>
+  <li>changes to Multiview, the small or floating window, and listening in the background;</li>
+  <li>Yuki's warning and error messages, including technical error text;</li>
+  <li>when Yuki went to the background or came back;</li>
+  <li>if Yuki crashed, the kind of error and where in Yuki's code it happened.</li>
+</ul>
+<p>
+  Each line carries the device's local time. The record also notes how many times the device
+  has started up (a counter Android keeps). While Report a problem is switched on, the record
+  is kept in Yuki's private storage on your device, whether or not you ever send a report. Only
+  the latest sessions are kept: when the record reaches its size limit, the oldest lines go
+  first. There is no time limit. The record is deleted when you turn off <strong>Settings
+  &#9656; Problem reporting</strong>, clear Yuki's data or uninstall it.
+</p>
+
+<p><strong>What a report never contains</strong></p>
+<ul>
+  <li>your provider login or password, or any access token;</li>
+  <li>your provider's address or host name;</li>
+  <li>your name, your email address or your profile names;</li>
+  <li>anything from other apps.</li>
+</ul>
+<p>There are two exceptions:</p>
+<ul>
+  <li>whatever you choose to type into a note;</li>
+  <li>a login or password made only of digits inside a playlist or guide address, which Yuki may
+    not recognise in a technical error message.</li>
+</ul>
+<p>
+  Before a report leaves the device, Yuki removes from the record, the details and the note
+  everything you stored in Yuki: every playlist, portal and server address and its parts
+  (except parts that are only a number or a general word such as <code>live</code>), logins, passwords, keys and profile names. Each one is replaced by <code>***</code>, also
+  when it appears in different letter case, encoded for a web address, or in Base64. Web
+  addresses in error messages are cut down to their shape, for example
+  <code>http://***:8080/***.ts</code>. Where Yuki recognises a server name in a network error
+  message, it removes it from the record too, including servers you never stored (for example a
+  mistyped address).
+</p>
+<p>
+  <strong>Channel names and programme or film titles are not sent on purpose.</strong> Where
+  the record mentions a channel or a title, it shows only a short tag, such as
+  <code>#3fa9c2d1</code>. The tag cannot be turned back into a name. It stays the same while
+  Yuki keeps running and changes every time Yuki starts. It never matches the tag the same
+  channel has on another device.
+</p>
+<p>
+  <strong>Technical error text is included</strong>, because it is what explains a fault. It is
+  cleaned of the details you stored, as above. Some error messages are written by other
+  software components inside Yuki, not by Yuki itself. Rarely, such a message may still contain
+  a name, for example a channel's name.
+</p>
+<p>
+  <strong>The note (phones and tablets).</strong> You can type a note of up to 1,000
+  characters. It is optional, and it is kept with the report. Before the note leaves your
+  device, Yuki replaces the details you stored in Yuki with <code>***</code>. Anything else you
+  type is sent as written, so please do not include passwords or other personal details.
+</p>
+
+<p>
+  <strong>The device value.</strong> On the device, Yuki makes this value from an identifier
+  Android gives this app on this device, using a one-way hash. That means:
+</p>
+<ul>
+  <li>it is tied to the device, not to any account or person;</li>
+  <li>Android's identifier itself never leaves the device;</li>
+  <li>it is the same for every report from the device, it stays the same if you reinstall Yuki,
+    and it changes if the device is reset to factory settings.</li>
+</ul>
+<p>
+  It is used when you open Report a problem or send a report. When you send, the value is kept
+  with the report for 14 days, so that the service can count how many reports one device sends
+  in a day and reporting cannot be abused. The service stores the value only in a further
+  scrambled form. The value is not anonymous: because it stays the same, it shows that two
+  reports came from the same device, for as long as it is kept.
+</p>
+<p>
+  <strong>Reports carry no name, email address or account.</strong> Each report gets a short
+  <strong>reference code</strong>, such as <code>YK-4F7Q</code>, shown on screen when it is
+  sent. The code is the only way to identify a report. If you write to me about a problem,
+  quote the code so that I can find your report.
+</p>
+
+<p><strong>Where reports go, and who sees them</strong></p>
+<ul>
+  <li>A report travels over an encrypted connection to a small report service that I run. A
+    cloud hosting provider runs this service and stores the activity record and the note.</li>
+  <li>The service then adds the report to a private issue list, held by a code-hosting service,
+    that only I read. Each report is one item in that list. The item shows the facts listed
+    above and links to the record and the note, but does not contain them. The links are long
+    random addresses that are written only in that private list.</li>
+  <li>These providers carry and hold reports on my behalf.</li>
+  <li>Like any connection, they see your device's network (IP) address when your device
+    connects, both for a report and for the check on opening. The report service does not keep
+    it with the report.</li>
+</ul>
+
+<p><strong>How long reports are kept</strong></p>
+<ul>
+  <li>Within an hour of a report turning <strong>14 days</strong> old, the report service
+    deletes its activity record and its note. It also erases the device value and the
+    per-report number kept with it. After that, nothing the service keeps links the report to a
+    device.</li>
+  <li>The hosting provider keeps an automatic history of the report service's database, so that
+    it can be restored after a fault. A deleted record, note or device value stays in that
+    history for up to 7 more days, and is then gone for good.</li>
+  <li>What stays for good is the summary of the problem: the item in my private list, and the
+    report service's copy of the same facts. These are the kind of problem, where it was
+    opened, the Yuki version and build, the device's maker and model, its Android version and
+    API level, the language, Free or Premium, the type of device, whether several pictures were
+    showing, how many channels at once Yuki has found this device can show, whether there was
+    more than one profile, the day the report was sent and the time-zone offset, the reference
+    code and the day the report arrived. Both keep the day only, not the time: the report
+    service cuts its copy's times to the day when it deletes the record. The code-hosting
+    service that holds my list shows when each item was created, which is about when the report
+    was sent, to anyone who can read the list (only me). The item also keeps its links to the
+    record and the note, which then say they were deleted after 14 days. The summary holds no
+    device value and no link to the device. It has no deletion date.</li>
+  <li>The check on opening keeps nothing.</li>
+  <li>To have a report deleted sooner, write to me with its reference code.</li>
+</ul>
+
+<h3>7. What I do not do</h3>
+<ul>
+  <li>No crash reporting service is built into the app. Nothing is sent to me about a crash or
+    a fault unless you choose to send a report (section 6). The only other diagnostics sent
+    are the playback-failure categories and the loading times in section 3, under the
+    usage-data choice described there.</li>
+  <li>Your content, playlists, credentials and watch history are never uploaded to me, and they
+    go to no one but the provider you configured and, when you cast, your own Cast device. A
+    report you choose to send includes Yuki's activity record, which shows channels and
+    titles only as tags (section 6).</li>
   <li>I do not sell personal information, and I do not share it for cross-context behavioural advertising.</li>
 </ul>
 
@@ -224,9 +419,13 @@
 </p>
 <p>
   <strong>In Yuki's case you can exercise most of these yourself, immediately.</strong>
-  Because there is no account and no server-side copy, everything the app knows about you
-  is on your device: clearing the app's data or uninstalling it erases the lot, with
-  no request to me and no waiting.
+  Because there is no account, what the app knows about you is on your device: clearing the
+  app's data or uninstalling it erases the lot, with no request to me and no waiting.
+</p>
+<p>
+  The exception is a problem report you sent. It carries no name or account, and I can find it
+  only by its reference code; section 6 says how long it is kept. To have a report deleted
+  sooner, write to me with its reference code.
 </p>
 <p>
   For the data held by Google on my behalf - Firebase measurements and advertising
@@ -246,6 +445,9 @@
   <tr><td>Everything stored on your device</td><td>Until you delete it, clear app data, or uninstall</td></tr>
   <tr><td>Cached Premium status</td><td>Re-checked with Google Play regularly; removed on uninstall</td></tr>
   <tr><td>Firebase measurements</td><td>Per Google's retention settings for the Firebase project</td></tr>
+  <tr><td>Problem report: activity record and note</td><td>14 days after the report arrives, then up to 7 more days in the hosting provider's database history</td></tr>
+  <tr><td>Problem report: device value and per-report number</td><td>14 days after the report arrives, then up to 7 more days in the same history</td></tr>
+  <tr><td>Problem report: summary of the problem (facts and reference code, no device value)</td><td>No deletion date; deleted sooner if you ask with the reference code</td></tr>
 </table>
 
 <h2>Security</h2>
